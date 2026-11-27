@@ -13,10 +13,10 @@
 
 ## 📖 关于 / About
 
-> **🇨🇳 中文**：  
+> **🇨🇳 中文**：
 > **打字的时候随手学习英文，在最不影响原有环境的情况下小而美的组件，即装即用，不影响原有输入法。**
-> 
-> **🇬🇧 English**：  
+>
+> **🇬🇧 English**：
 > **Learn English effortlessly on the fly while typing. An exquisite, lightweight desktop widget that works out of the box without altering your original workflow or interfering with your existing input methods.**
 
 ---
@@ -126,7 +126,7 @@
 
 ```bash
 # 1. 克隆代码仓库 / Clone Repository
-git clone https://github.com/opopile/EnglishShadowCompanion.git
+git clone https://github.com/xuyao-zhang/EnglishShadowCompanion.git
 cd EnglishShadowCompanion
 
 # 2. 安装 Python 依赖 / Install Dependencies
